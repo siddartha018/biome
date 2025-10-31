@@ -10,7 +10,7 @@
     "tailwindcss": "^4.1.11"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "execute": "node dist/generate-tailwind-preset.js"
   },
   "devDependencies": {
